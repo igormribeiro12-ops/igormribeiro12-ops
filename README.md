@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:242731,100:323644&height=110&section=header&text=Ribeiro&fontColor=ffffff&fontSize=38&fontAlignY=55" width="100%" />
   <br/><br/>
-  <p><code>PYTHON &nbsp;•&nbsp; WEB &nbsp;•&nbsp; INTERFACES INTERATIVAS</code></p>
+  <p><code>FULL STACK &nbsp;•&nbsp; BACK-END &nbsp;•&nbsp; FRONT-END</code></p>
 </div>
 
 <br/>
@@ -22,7 +22,7 @@
     <td width="65%" valign="middle">
       <h3>01 / SOBRE MIM</h3>
       <p>
-        Sou <b>Ribeiro</b>, desenvolvedor com foco em Python, web e interfaces interativas.
+        Sou <b>Ribeiro</b>, desenvolvedor <b>full stack</b>: trabalho tanto no <b>back-end</b> (APIs, regras de negócio, bancos de dados e automações) quanto no <b>front-end</b> (interfaces web interativas e responsivas).
       </p>
       <p>
         Minha área é Análise e Desenvolvimento de Sistemas. Transformo ideias em código e interfaces em experiências.
