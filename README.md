@@ -53,10 +53,16 @@
       <p><sub><b>AS FERRAMENTAS POR TRÁS DAS IDEIAS</b></sub></p>
       <br/>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,c,js,html,css&perline=5" />
+        <img src="https://skillicons.dev/icons?i=python,php,java,ts,js&perline=5" />
       </p>
       <p>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4" />
+        <img src="https://skillicons.dev/icons?i=c,html,css,git,github&perline=5" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=vscode,figma&perline=2" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
