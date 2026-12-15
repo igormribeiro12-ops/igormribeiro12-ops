@@ -1,0 +1,101 @@
+<!-- BANNER DO TOPO -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:242731,100:323644&height=110&section=header&text=igormribeiro12-ops&fontColor=ffffff&fontSize=38&fontAlignY=55" width="100%" />
+  <br/><br/>
+  <p><code>PYTHON &nbsp;•&nbsp; WEB &nbsp;•&nbsp; INTERFACES INTERATIVAS</code></p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=444c56&height=2" width="100%" />
+</div>
+
+<br/>
+
+<!-- SEÇÃO 01 / SOBRE MIM -->
+<table align="center" width="100%">
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="./img/rose.svg" width="220" alt="Rosa desenhada em ASCII" />
+    </td>
+    <td width="65%" valign="middle">
+      <h3>01 / SOBRE MIM</h3>
+      <p>
+        Sou <b>igormribeiro12-ops</b>, desenvolvedor com foco em Python, web e interfaces interativas.
+      </p>
+      <p>
+        Minha área é Análise e Desenvolvimento de Sistemas. Transformo ideias em código e interfaces em experiências.
+      </p>
+      <br/>
+      <p><b>CRIAR. APRENDER. REFINAR.</b></p>
+      <br/>
+      <p>
+        <a href="mailto:igormribeiro12@gmail.com">
+          <img src="https://img.shields.io/badge/GMAIL-444c56?style=for-the-badge&logo=gmail&logoColor=white" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/igormribeiro12-ops">
+          <img src="https://img.shields.io/badge/GITHUB-2b3137?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- SEÇÃO 02 / TECNOLOGIAS -->
+<table align="center" width="100%">
+  <tr>
+    <td width="65%" align="center" valign="middle">
+      <h3>02 / TECNOLOGIAS</h3>
+      <p><sub><b>AS FERRAMENTAS POR TRÁS DAS IDEIAS</b></sub></p>
+      <br/>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,c,js,html,css&perline=5" />
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4" />
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="./img/tree.svg" width="220" alt="Árvore de Natal desenhada em ASCII" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=444c56&height=2" width="100%" />
+</div>
+
+<br/>
+
+<!-- SEÇÃO 03 / ATIVIDADE -->
+<div align="center">
+  <h3>03 / ATIVIDADE</h3>
+  <p><sub><b>UM COMMIT DE CADA VEZ.</b></sub></p>
+  <br/>
+
+  <img src="https://ghchart.rshah.org/2ea44f/igormribeiro12-ops" width="95%" />
+
+  <br/><br/>
+
+  <p>
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=igormribeiro12-ops&show_icons=true&hide_border=false&border_color=444c56&bg_color=242731&title_color=ffffff&text_color=e6edf3&icon_color=f78166" />
+    &nbsp;
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igormribeiro12-ops&layout=compact&hide_border=false&border_color=444c56&bg_color=242731&title_color=ffffff&text_color=e6edf3" />
+  </p>
+
+  <p>
+    <img src="https://streak-stats.demolab.com?user=igormribeiro12-ops&hide_border=false&border=444c56&background=242731&ring=f78166&fire=f78166&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" />
+  </p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=444c56&height=2" width="100%" />
+</div>
