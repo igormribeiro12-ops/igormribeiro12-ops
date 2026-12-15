@@ -1,6 +1,6 @@
 <!-- BANNER DO TOPO -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:242731,100:323644&height=110&section=header&text=igormribeiro12-ops&fontColor=ffffff&fontSize=38&fontAlignY=55" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:242731,100:323644&height=110&section=header&text=Ribeiro&fontColor=ffffff&fontSize=38&fontAlignY=55" width="100%" />
   <br/><br/>
   <p><code>PYTHON &nbsp;•&nbsp; WEB &nbsp;•&nbsp; INTERFACES INTERATIVAS</code></p>
 </div>
@@ -22,7 +22,7 @@
     <td width="65%" valign="middle">
       <h3>01 / SOBRE MIM</h3>
       <p>
-        Sou <b>igormribeiro12-ops</b>, desenvolvedor com foco em Python, web e interfaces interativas.
+        Sou <b>Ribeiro</b>, desenvolvedor com foco em Python, web e interfaces interativas.
       </p>
       <p>
         Minha área é Análise e Desenvolvimento de Sistemas. Transformo ideias em código e interfaces em experiências.
