@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Linguagens mais usadas">
+<title>Linguagens mais usadas</title>
+<rect x="0.5" y="0.5" width="359" height="199" rx="6" fill="#242731" stroke="#444c56"/>
+<text x="25" y="35" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600">Linguagens mais usadas</text>
+<clipPath id="bar"><rect x="25" y="52" width="310" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="25.00" y="52" width="228.85" height="8" fill="#3178c6"/>
+<rect x="253.35" y="52" width="50.65" height="8" fill="#e34c26"/>
+<rect x="303.50" y="52" width="13.44" height="8" fill="#663399"/>
+<rect x="316.43" y="52" width="11.12" height="8" fill="#f1e05a"/>
+<rect x="327.05" y="52" width="5.16" height="8" fill="#b07219"/>
+<rect x="331.71" y="52" width="3.71" height="8" fill="#4F5D95"/>
+<rect x="334.92" y="52" width="0.58" height="8" fill="#89e051"/>
+</g>
+<circle cx="30" cy="84" r="5" fill="#3178c6"/><text x="41" y="88" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">TypeScript <tspan fill="#8b949e">73.7%</tspan></text>
+<circle cx="195" cy="84" r="5" fill="#e34c26"/><text x="206" y="88" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">HTML <tspan fill="#8b949e">16.2%</tspan></text>
+<circle cx="30" cy="108" r="5" fill="#663399"/><text x="41" y="112" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">CSS <tspan fill="#8b949e">4.2%</tspan></text>
+<circle cx="195" cy="108" r="5" fill="#f1e05a"/><text x="206" y="112" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">JavaScript <tspan fill="#8b949e">3.4%</tspan></text>
+<circle cx="30" cy="132" r="5" fill="#b07219"/><text x="41" y="136" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">Java <tspan fill="#8b949e">1.5%</tspan></text>
+<circle cx="195" cy="132" r="5" fill="#4F5D95"/><text x="206" y="136" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">PHP <tspan fill="#8b949e">1.0%</tspan></text>
+<circle cx="30" cy="156" r="5" fill="#89e051"/><text x="41" y="160" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">Shell <tspan fill="#8b949e">0.0%</tspan></text>
+<text x="345" y="188" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10" text-anchor="end">atualizado em 17/12/2026</text>
+</svg>
