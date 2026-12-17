@@ -188,7 +188,9 @@ def stats_svg(s):
 
 
 def langs_svg(s, top=8):
-    langs = s["langs"][:top]
+    grand_total = sum(size for _, size in s["langs"]) or 1
+    # Esconde linguagens com menos de 0,1% (aparecem como "0.0%").
+    langs = [(n, size) for n, size in s["langs"] if size / grand_total >= 0.001][:top]
     total = sum(size for _, size in langs) or 1
     width, bar_w = 360, 310
     parts, x = [], 25.0
