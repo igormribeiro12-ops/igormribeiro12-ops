@@ -35,6 +35,10 @@
           <img src="https://img.shields.io/badge/GMAIL-444c56?style=for-the-badge&logo=gmail&logoColor=white" />
         </a>
         &nbsp;
+        <a href="https://www.linkedin.com/in/igor-emanuel-4621a93b6">
+          <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+        </a>
+        &nbsp;
         <a href="https://github.com/igormribeiro12-ops">
           <img src="https://img.shields.io/badge/GITHUB-2b3137?style=for-the-badge&logo=github&logoColor=white" />
         </a>
