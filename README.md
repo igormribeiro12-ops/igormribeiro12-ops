@@ -89,18 +89,15 @@
   <p><sub><b>UM COMMIT DE CADA VEZ.</b></sub></p>
   <br/>
 
-  <img src="https://ghchart.rshah.org/2ea44f/igormribeiro12-ops" width="95%" />
+  <!-- Cartões gerados automaticamente por .github/workflows/stats.yml -->
+  <img src="./img/calendar.svg" width="95%" alt="Calendário de contribuições" />
 
   <br/><br/>
 
   <p>
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=igormribeiro12-ops&show_icons=true&hide_border=false&border_color=444c56&bg_color=242731&title_color=ffffff&text_color=e6edf3&icon_color=f78166" />
+    <img height="180" src="./img/stats.svg" alt="Estatísticas do GitHub" />
     &nbsp;
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igormribeiro12-ops&layout=compact&hide_border=false&border_color=444c56&bg_color=242731&title_color=ffffff&text_color=e6edf3" />
-  </p>
-
-  <p>
-    <img src="https://streak-stats.demolab.com?user=igormribeiro12-ops&hide_border=false&border=444c56&background=242731&ring=f78166&fire=f78166&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" />
+    <img height="180" src="./img/langs.svg" alt="Linguagens mais usadas" />
   </p>
 </div>
 

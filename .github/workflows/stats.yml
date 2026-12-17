@@ -1,0 +1,48 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  schedule:
+    - cron: "0 */3 * * *" # a cada 3 horas
+  workflow_dispatch: # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/stats.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar cartões
+        env:
+          # Opcional: crie o secret METRICS_TOKEN (um token pessoal) para
+          # incluir repositórios e contribuições privadas.
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/stats.py
+
+      - name: Salvar se mudou
+        run: |
+          git add img/stats.svg img/langs.svg img/calendar.svg
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualizar estatísticas do perfil"
+          git push
